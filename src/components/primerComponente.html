@@ -1,0 +1,17 @@
+<div style="padding:20px">
+  <p>Funciona bien</p>
+  <label for="edad" > Introduce tu edad:</label>
+  <input placeholder="Escribe tu edad"
+  id="eda"
+  type="number"
+  [formControl]="edadControl"
+  />
+
+  @if((esMayorDeEdad$| async)=== true){
+    <p style="color:green">Eres mayor de edad.</p>
+
+  }@else if((esMayorDeEdad$|async
+  )===false){
+    <p style="color: red">Eres menor de edad.</p>
+  }
+</div>
